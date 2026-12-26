@@ -5,8 +5,6 @@
   </picture>
 </p>
 
-<p align="center"><b>Quotes, orders and invoices for small Malaysian businesses, from the chat you already use.</b></p>
-
 <p align="center">
   <a href="https://laris.larmkx.com">Website</a> ·
   <a href="https://laris.larmkx.com/download">Download</a> ·
