@@ -34,7 +34,6 @@ English, Bahasa Malaysia, 中文 and தமிழ் on the website.
 |---|---|
 | **[laris-plugin](https://github.com/larisniaga/laris-plugin)** | Lets Claude Code, Antigravity and other AI tools search your records and work out prices. Read-only |
 | **[Developer pages](https://laris.larmkx.com/#/developers)** | The API, webhooks and the connection for AI tools |
-| **[Source code](https://github.com/lkaixian/laris)** | The server, website, desktop and Android apps (Apache-2.0) |
 
 In Claude Code:
 
