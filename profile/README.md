@@ -6,11 +6,11 @@
 </p>
 
 <p align="center">
-  <a href="https://laris.larmkx.com">Website</a> ·
-  <a href="https://laris.larmkx.com/download">Download</a> ·
-  <a href="https://laris.larmkx.com/#/support">Support</a> ·
-  <a href="https://laris.larmkx.com/#/developers">Developers</a> ·
-  <a href="https://laris.larmkx.com/status">Status</a>
+  <a href="https://larisniaga.com">Website</a> ·
+  <a href="https://larisniaga.com/download">Download</a> ·
+  <a href="https://larisniaga.com/#/support">Support</a> ·
+  <a href="https://larisniaga.com/#/developers">Developers</a> ·
+  <a href="https://larisniaga.com/status">Status</a>
 </p>
 
 A customer asks for a price on WhatsApp or Telegram. AI reads the message, **your own rules set the price**, and no quote goes out before you approve it. LARIS then follows the job, the delivery, the invoice and the payment.
@@ -21,10 +21,10 @@ A customer asks for a price on WhatsApp or Telegram. AI reads the message, **you
 
 | | | |
 |---|---|---|
-| <img src="img/laris-cloud.png" alt="" width="40"> | **[LARIS Cloud](https://laris.larmkx.com)** | Opens in the browser, nothing to install. We run the server. Starts free |
-| <img src="img/laris-app-icon.png" alt="" width="40"> | **[LARIS Desktop](https://laris.larmkx.com/download)** (beta) | A real program for Windows and Linux |
-| <img src="img/laris-app-icon.png" alt="" width="40"> | **[LARIS for Android](https://laris.larmkx.com/download/android)** (beta) | Customers, jobs and deliveries on the go, and approving sign-ins |
-| <img src="img/laris-enterprise.png" alt="" width="40"> | **[LARIS Enterprise](https://laris.larmkx.com/enterprise)** (alpha) | The whole of LARIS on your own computer or server |
+| <img src="img/laris-cloud.png" alt="" width="40"> | **[LARIS Cloud](https://larisniaga.com)** | Opens in the browser, nothing to install. We run the server. Starts free |
+| <img src="img/laris-app-icon.png" alt="" width="40"> | **[LARIS Desktop](https://larisniaga.com/download)** (beta) | A real program for Windows and Linux |
+| <img src="img/laris-app-icon.png" alt="" width="40"> | **[LARIS for Android](https://larisniaga.com/download/android)** (beta) | Customers, jobs and deliveries on the go, and approving sign-ins |
+| <img src="img/laris-enterprise.png" alt="" width="40"> | **[LARIS Enterprise](https://larisniaga.com/enterprise)** (alpha) | The whole of LARIS on your own computer or server |
 
 English, Bahasa Malaysia, 中文 and தமிழ் on the website.
 
@@ -33,7 +33,7 @@ English, Bahasa Malaysia, 中文 and தமிழ் on the website.
 | | |
 |---|---|
 | **[laris-plugin](https://github.com/larisniaga/laris-plugin)** | Lets Claude Code, Antigravity and other AI tools search your records and work out prices. Read-only |
-| **[Developer pages](https://laris.larmkx.com/#/developers)** | The API, webhooks and the connection for AI tools |
+| **[Developer pages](https://larisniaga.com/#/developers)** | The API, webhooks and the connection for AI tools |
 
 In Claude Code:
 
@@ -44,6 +44,6 @@ In Claude Code:
 
 ## Something wrong?
 
-[Report a problem](https://laris.larmkx.com/#/report). You do not need an account, and please leave customer details out of public GitHub issues.
+[Report a problem](https://larisniaga.com/#/report). You do not need an account, and please leave customer details out of public GitHub issues.
 
 <sub>Made in Johor, Malaysia by SPARK SURGE.</sub>
